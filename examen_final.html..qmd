@@ -1,0 +1,27 @@
+---
+title: "Análisis estadístico de actividad física, sueño y glucosa"
+author: "Estudiante"
+format: html
+---
+
+## Introducción
+
+En este trabajo se realizó un análisis estadístico de datos relacionados con la actividad física, la calidad del sueño y los niveles de glucosa. El objetivo fue aplicar los conocimientos aprendidos en clase e interpretar los resultados obtenidos.
+
+## Análisis estadístico
+
+### 1. Actividad física y calidad del sueño
+
+Se aplicó la prueba Chi-cuadrado y se obtuvo un valor p de 0.02753. Esto indica que existe una relación estadísticamente significativa entre la actividad física y la calidad del sueño.
+
+### 2. Actividad física y glucosa
+
+Se utilizó el análisis ANOVA y se obtuvo un valor p de 0.0746. No se encontraron diferencias estadísticamente significativas en los niveles de glucosa según el nivel de actividad física.
+
+### 3. Circunferencia abdominal y glucosa
+
+Se realizó una regresión lineal. El resultado mostró una relación positiva y significativa entre la circunferencia abdominal y la glucosa en ayunas (p = 0.00002145). El modelo explica el 18.64% de la variación de la glucosa.
+
+## Conclusión
+
+Al realizar este trabajo pude comprender mejor cómo se aplican las pruebas estadísticas y cómo interpretar sus resultados. Se encontró una relación entre la actividad física y la calidad del sueño, mientras que para la glucosa no hubo diferencias significativas según la actividad física. También se observó que una mayor circunferencia abdominal se relaciona con mayores niveles de glucosa.
